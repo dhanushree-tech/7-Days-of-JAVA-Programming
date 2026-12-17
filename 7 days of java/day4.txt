@@ -1,0 +1,464 @@
+10/12/2026   THURSDAY
+----------------------------------------------------------------------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number:");
+        int n = sc.nextInt();
+        for(int i=1;i<=n;i++)
+        {
+            for(int j=1;j<=i;j++)
+            {
+                System.out.print(" * ");
+            }
+            System.out.println();
+            }
+        }
+    }
+--------------------------------------------1-----hollow pattern---------------------------------------------------------------------
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=no;j++) // inner for 
+	{
+        if(i==1 || j==1 || i==no || j==no)
+	            System.out.print("* ");
+        
+        else
+            	System.out.print("  ");
+        
+        } // j++ 
+	System.out.println();
+} 
+
+}
+}//
+--------------------------------------------------2---------x-----------------------------------------------------------
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=no;j++) // inner for 
+	{
+        if(i==j || (i+j)==no+1 )
+	            System.out.print("* ");
+        
+        else
+            	System.out.print("  ");
+        
+        } // j++ 
+	System.out.println();
+} 
+
+}
+}//
+============
+output:
+*                     * 
+  *                 *   
+    *             *     
+      *         *       
+        *     *         
+          * *           
+          * *           
+        *     *         
+      *         *       
+    *             *     
+  *                 *   
+*                     * 
+----------------------------------------------------------------------------------------------------------------------
+a,c,d,e,f,h,i,j,k,l,m,n,w,p,q,r,s,t,u,v,w,y,z
+-----------------------------------------------3 --------abc---------------------------------------------------------------
+
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+
+for(int i=1;i<=no;i++) // outer for
+{   
+    int a= 65;
+	for(int j=1;j<=i;j++) // inner for 
+	{
+        System.out.print((char)a+" ");
+        a++;
+        } // j++ 
+	System.out.println();
+} 
+
+}
+}//
+
+output:
+A 
+A B 
+A B C 
+A B C D 
+A B C D E 
+-------------------------------------------4------------abcd---------------------------------------------------------------
+
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+int a= 65;
+for(int i=1;i<=no;i++) // outer for
+{   
+    
+	for(int j=1;j<=i;j++) // inner for 
+	{
+        System.out.print((char)a+" ");
+        a++;
+        } // j++ 
+	System.out.println();
+} 
+
+}
+}//
+  output:
+
+A 
+B C 
+D E F 
+G H I J 
+K L M N O 
+---------------------------------------------AAAAAA-------------------------------------------------------------------------
+
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+int a= 65;
+for(int i=1;i<=no;i++) // outer for
+{   
+	for(int j=1;j<=i;j++) // inner for 
+	{
+        System.out.print((char)a+" ");
+        
+        } 
+    a++;
+    // j++ 
+	System.out.println();
+} 
+
+}
+}//
+
+output:
+Enter No : 5
+A 
+B B 
+C C C 
+D D D D 
+E E E E E 
+
+-------------------------------------------------pascal pattern---------------------------------------------------------------------
+
+import java.util.Scanner;
+
+class Prg1
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+int c=1;
+for(int i=0;i<no;i++) // outer for
+{   
+	for(int j=0;j<=i;j++) // inner for 
+	{
+        if(j== 0){
+          c=1;
+        }else{
+            c = c*(i-j+1)/j;
+       
+        }
+        System.out.print(c+ "  ");
+      
+        }   System.out.println();
+
+    // j++ 
+	
+} 
+
+}
+}//
+
+
+output:
+
+1  
+1  1  
+1  2  1  
+1  3  3  1  
+1  4  6  4  1  
+----------------------------------------------array-----------------------------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter no of Elements:");
+    int  a = sc.nextInt();
+    int n[]=new int[a];
+    for (int i =0;i<a;i++){
+      System.out.print("Enter elements " +i+ " : ");
+    n[i]=sc.nextInt();
+    
+    }
+     for (int i=0;i<a;i++){
+         System.out.print( +n[i]+ " ");
+     }   
+    }
+}
+
+output:
+Enter no of Elements:
+5
+Enter elements 0 : 12
+Enter elements 1 : 24
+Enter elements 2 : 5
+Enter elements 3 : 6
+Enter elements 4 : 
+3
+12 24 5 6 3 
+___________________________________________________threee_________________________________________________________________
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter no :");
+    int a = sc.nextInt();
+    int b=1;
+    int n[][][]=new int[a][a][a];
+    for (int i =0;i<a;i++){
+        for (int j =0;j<a;j++){
+            for (int k =0;k<a;k++){
+               n[i][j][k]=b++;
+               System.out.print(n[i][j][k] + " ");
+        }
+       System.out.println(" ");
+     }  
+     System.out.println(" ");
+    }
+}
+}
+output:
+Enter no :
+3
+1 2 3  
+4 5 6  
+7 8 9  
+ 
+10 11 12  
+13 14 15  
+16 17 18  
+ 
+19 20 21  
+22 23 24  
+25 26 27  
+________________________________________________three matrix______________________________________________________________________
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter no :");
+    int a = sc.nextInt();
+    int b=1;
+    int n[][][]=new int[a][a][a];
+ 
+    for (int i =0;i<a;i++){
+        System.out.println("Matrix : " +i);
+        for (int j =0;j<a;j++){
+            for (int k =0;k<a;k++){
+               n[i][j][k]=b++;
+               System.out.print(n[i][j][k] + " ");
+        }
+       System.out.println(" ");
+     }  
+     System.out.println(" ");
+    }    
+    
+}
+}  
+
+Enter no :
+3
+Matrix : 0
+1 2 3  
+4 5 6  
+7 8 9  
+ 
+Matrix : 1
+10 11 12  
+13 14 15  
+16 17 18  
+ 
+Matrix : 2
+19 20 21  
+22 23 24  
+25 26 27  
+ 
+
+
+ ___________________________________________arr1+arr2=arr3___________________________________________________________________
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter no :");
+    int a = sc.nextInt();
+    int b=10;
+    int n1[][][]=new int[a][a][a];
+    int n2[][][]=new int[a][a][a];
+    int n3[][][]=new int[a][a][a];
+    for (int m=0;m<a;m++)
+    {
+         System.out.println("Arr " +m +" :");
+         for (int i =0;i<a;i++){
+            for (int j =0;j<a;j++){
+                n1[m][i][j]=b;
+                n2[m][i][j]=n1[m][i][j];
+                n3[m][i][j]=n1[m][i][j]+n2[m][i][j];
+                System.out.print(n3[m][i][j] + " ");
+                b=b+10;
+        }
+       System.out.println(" ");
+     }  
+     System.out.println(" ");
+    }    
+    }  
+}
+  Enter no :
+2
+Arr 0 :
+20 40  
+60 80  
+ 
+Arr 1 :
+100 120  
+140 160 
+_____________________________________________dynamic columns_____________________________________________________________________________
+
+
+
+
+
+______________________________________________jagged array__________________________________________________________________________________
+ 
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    
+    int a1[]= {101,102,103,104,105,106,107,108,109,110,111,121,123};
+    int a2[]= {101,102,103,104,105,106};
+    int a3[]= {101,102,103,104};
+    int two [][]={a1,a2,a3};
+    for (int i =0;i<two.length;i++){
+            for (int j=0;j<two[i].length;j++){
+                
+                System.out.print(two[i][j] +" ");
+              
+        }
+    
+    
+     System.out.println();
+    }    
+    }  
+}
+
+101 102 103 104 105 106 107 108 109 110 111 121 123 
+101 102 103 104 105 106 
+101 102 103 104 
+
+_____________________________________________________________arrays sort__________________________________________________________________________________
+
+import java.util.Scanner;
+import java.util.Arrays;
+public class Main{
+    public static void main(String []args){
+    
+    int a1[]= {7,1,2,12,3,6,9};
+    Arrays.sort(a1);
+    for (int i :a1){
+        System.out.print(i +" ");
+         
+    }    
+    }  
+}
+__________________________leetcode____________merge sort_______________________________
+class Solution {
+    public void merge(int[] nums1, int m, int[] nums2, int n) {
+        for(int i=0;i<n;i++){
+            nums1[m+i] = nums2[i];
+        }
+        Arrays.sort(nums1);
+    }
+}
+
+_____________________________________________leetcode 73_________________________________________________________________
+class Solution {
+    public void setZeroes(int[][] matrix) {
+        int r= matrix.length;
+        int c=matrix[0].length;
+        int [][] arr= new int[r][c];
+        for(int i=0;i<r;i++){
+              for(int j=0;j<c;j++){
+                arr[i][j]=matrix[i][j];
+                }
+        }
+        for(int i=0;i<r;i++){
+              for(int j=0;j<c;j++){
+                if (arr[i][j]==0){
+
+                      for(int k=0;k<c;k++)
+                        matrix[i][k]=0;
+                        for(int k=0;k<r;k++)
+                        matrix[k][j]=0;
+                
+                      
+        }
+     }
+    }
+ 
+        }
+}
+______________________________________________________________________________________________________________________

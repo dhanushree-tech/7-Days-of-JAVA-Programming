@@ -1,0 +1,389 @@
+08/12/26     TUESDAY
+
+LEETCODE 
+
+1.319
+
+class Solution {
+    public int bulbSwitch(int n) {
+        return (int)Math.sqrt(n);
+    }
+}
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Notes from codedpad
+
+
+Data Types 
+------------------
+In Java, the data types can be categorized into two main groups: Primitive Data Types and Reference Data Types.
+
+Primitive Data Types:
+---------------------------------
+byte:  Range: -128 to 127. Size - 1 byte. Default value is 0.
+short: Range: -32,768 to 32,767. Size - 2 bytes. Default value is 0.
+int:  Range: -2^31 to 2^31 (-2,147,483,648 to 2,147,483,647). Size - 4 bytes [214 crore, 74 laks 83 thousand 6 hundred and 47]. Default value is 0.
+long: Range: -2^63 to 2^63 (-9,223,372,036,854,775,808 to 9,223,372,036,854,775,807)  . Size 8 bytes . Default value is 0L.
+                       [Nine quintillion two hundred twenty-three quadrillion three hundred seventy-two trillion thirty-six billion eight hundred fifty-four million seven hundred seventy-five thousand eight hundred seven.]
+float:  It typically provides around 6-7 decimal digits of precision Example: 3.14f. Size - 4 bytes. Default value is 0.0f.
+double: It typically provides around 15 decimal digits of precision. Example: 3.14. Size - 8 bytes. Default value is 0.0d.
+char: 16-bit Unicode character. Size - 2 bytes.  Default value is '\u0000' (represents the null character).
+boolean: Represents true or false. Not precisely defined, but it's commonly considered to be implementation-dependent. Default value is false.
+
+Reference Data Types: [non-primitive]
+------------------------------------ 
+Class Types: Custom-defined data types using classes.
+Array Types: Arrays that can hold multiple values of the same type.
+Interface Types: Interface references.
+Enum Types: Enumeration types introduced in Java 5, used to define collections of constants. 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+LEETCODE 
+
+2.  326  power of three
+
+class Solution {
+    public boolean isPowerOfThree(int n) {
+        return n>0 &&  1162261467%n==0;
+    }
+}
+-----------------------------------------------------------------------------------------------------------------
+3.342  power of four
+
+class Solution {
+    public boolean isPowerOfFour(int n) {
+     return n>0 && (n&(n-1))==0 && (n%0x55555555) !=0;   
+    }
+}
+
+------------------------------------------------------------------------------------------------------------
+
+pgrm 1 
+
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    System.out.println("");
+    if(n>=0 && n<10){
+        System.out.println("Single digit");
+    }
+    else if (n>=10 && n<100){
+        System.out.println("double digit");
+    }
+    else if (n>=100 && n<1000){
+        System.out.println("three digit");
+    }
+    else if (n>=1000 && n<10000){
+        System.out.println("four digits");
+    }
+    else {
+        System.out.println("out of range");
+    }
+    }
+    
+}
+
+-----------------------------------------------------------------------------------------------------------
+prgm 2
+
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner(System.in);
+    System.out.print("Enter the Character:");
+    char ch = sc.next().charAt(0);
+    int a =ch;
+    if (a>=65 && a<91){
+    System.out.println("Capital letter");
+    }else if (a>=97 && a<122){
+    System.out.println("Small letter");
+    }else if (a >=48 && a<58 ){
+    System.out.println("Numeric");
+    }else {
+        System.out.println("Symbol");
+    }
+    
+    }
+    
+}
+-----------------------------------------------------------------------------------------------------------
+
+prgm 3
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	System.out.println("Enter a Character:");
+	char ch = sc.next().charAt(0);
+	switch(ch)
+	{
+	 case'a':
+	 case'e':
+	 case'i':
+	 case'o':
+	 case'u':
+	 case'A':
+	 case'E':
+	 case'I':
+	 case'O':
+	 case'U':
+	 System.out.println(ch +" is vowel");
+	 break;
+	 
+	 default:
+	 System.out.println( ch +"is not a vowel");
+	}
+	}
+}
+-----------------------------------------------------------------------------------------------------------
+prgm 4
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	System.out.println("Enter a Month:");
+	String a =sc.nextLine();
+	
+	switch(a)
+	{
+	    case "Dec","Jan" , "Feb":
+	       System.out.println("Winter");
+	       break;
+        case "Mar","Apr","May","June" :
+	        System.out.println("Summer");
+	        break;
+	    case "July","Aug","Sep" :
+	        System.out.println("Monsoon");
+	        break;
+	    case "Oct", "Nov" :
+	        System.out.println("Post Monsoon / Autumn ");
+	        break;
+	        
+	    default:
+	        System.out.println("");
+	}
+	}
+}
+
+prgm 5 
+conditional operator 
+----------------------------------------------------------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter a:");
+    int a = sc.nextInt();
+    System.out.println("Enter b:");
+    int b = sc.nextInt();
+    String ans = a>b? "a is big":"b is big";
+    System.out.println("Answer is :" +ans);
+        
+    }
+}
+
+
+-----------------------------------------------------------------------------------------------------------
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter a:");
+    int a = sc.nextInt();
+    System.out.println("Enter b:");
+    int b = sc.nextInt();
+    System.out.println("Enter c:");
+        
+    int c = sc.nextInt();
+    String ans = a>b? a>c? "a is big":"c is big": b>c? "b is big":"c is big";
+    System.out.println("Answer is : " +ans);
+        
+    }
+}
+--------------------------------------------------------------------------------------------------------------------
+  LEETCODE 
+4.
+
+class Solution {
+    public boolean isSameAfterReversals(int num) {
+        return  num ==0 || num%10!=0;
+    }
+}
+-----------------------------------------------------------------------------------------------------------------------
+loopig
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter a:");
+    int a = sc.nextInt();
+    for(int i = 0; i<=10;i++)
+        System.out.print(i+",");
+    }
+}
+---------------------------------------------------------------------------------------------------------------------
+table
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter No :");
+    int a = sc.nextInt();
+    System.out.println("Enter Table:");
+    int  b = sc.nextInt();
+    for (int i=1; i<=a;i++){
+        int c = i*b;
+        System.out.println(i +" * "+ b +" = " +c);
+    }
+  
+    }
+}
+-------------------------------------------------------------------------------------------------------------------
+factorial 
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter No :");
+    int a = sc.nextInt();
+     int fact=1;
+    for (int i=1; i<=a;i++){
+        fact = fact*i;
+        System.out.println("Factorial :" +fact);
+       
+    }
+  
+    }
+}
+-----------------------------------------------------------------------------------------------------------------
+fibonacii
+
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter No :");
+    int a = sc.nextInt();
+    int f1 =1; int f2=0; int f3=1;
+    for (int i=1; i<=a;i++){
+        f3=f1+f2;
+        f1= f2;
+        f2=f3;
+        System.out.print(f3 +" ");
+    }
+    }
+}
+----------------------------------------------------------------------------------------------------------------------
+LEETCODE
+5.
+class Solution {
+    public int fib(int n) {
+        if(n<=1)
+        return n;
+        int f1=1; int f2=0; int f3=1;
+        for (int i = 1;i<=n;i++){
+            f3=f2+f1;
+            f1=f2;
+            f2=f3;
+        } 
+        return f3;
+
+    }
+}
+---------------------------------------------------------------------------------------------------------------------
+armstrong number
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    System.out.println("Enter No :");
+    int b = sc.nextInt();
+    int sum=0,a,m;
+        
+    m=b;
+        
+    while(b>=1){
+        a=b%10;
+        sum = sum+(a*a*a);
+        b=b/10;
+    }
+        if(sum==m)
+            System.out.println(m +" is a armstrong number");
+        else 
+            System.out.println(m +" is not a armstrong number");
+    
+    }
+}
+--------------------------------------------------------------------------------------------------
+
+LEETCODE 
+6.reverse a integer
+
+class Solution {
+    public int reverse(int x) {
+     int rev=0;
+     while(x!=0)    {
+        int digit = x%10;
+        x = x/10;
+
+        if(rev>Integer.MAX_VALUE/10  || rev ==Integer.MAX_VALUE && digit>7)
+        return 0;
+        if(rev<Integer.MIN_VALUE/10  || rev ==Integer.MIN_VALUE && digit<-8)
+        return 0;
+        rev =rev*10+digit;
+     } 
+     return rev;  
+    }
+}
+----------------------------------------------------------------------------------------------------
+
+ 
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+    Scanner sc = new Scanner (System.in);
+    int max= Integer.MAX_VALUE;
+    int min = Integer.MIN_VALUE;
+
+    System.out.println("Range upper limit:" +max);
+    System.out.println("Range lower limit:" +min);
+    }
+}
+---------------------------------------------------------------------------------------------------
+
+7.palindrome
+
+class Solution {
+    public boolean isPalindrome(int x) {
+        if(x<0 || (x%10 ==0 && x!=0))
+        return false;
+        int rev = 0;
+        while(x>rev)
+        {
+            rev = rev*10+x%10;
+            x= x/10;
+        }
+        return x==rev || x==rev/10;
+    }
+}
+----------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+

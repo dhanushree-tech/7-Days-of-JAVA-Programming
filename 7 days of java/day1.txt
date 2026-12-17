@@ -1,0 +1,139 @@
+07/12/2026  MONDAY
+
+1.Swapping three numbers without using extra variable
+
+
+class Main {
+    public static void main(String[] args) {
+    
+        int a = 10, b = 20, c = 30;
+
+        a = a + b + c; 
+        b = a - (b + c); 
+        c = a - (b + c); 
+    
+        System.out.println("a :" +a);
+        System.out.println("b :" +b);
+        System.out.println("c :" +c);
+    
+    }
+}
+
+
+2.reverse the given number without using &&,any predefined functioncand any extra varaible
+
+
+class Main {
+    public static void main(String[] args) {
+
+    int no = 12345;
+
+    System.out.println(no%10);
+    no = no/10;
+    System.out.println(no%10);
+    no = no/10;
+    System.out.println(no%10);
+    no = no/10;
+    System.out.println(no%10);
+    no = no/10;
+    System.out.println(no%10);
+    no = no/10;
+      
+    }
+}
+
+3.
+
+
+class Main {
+    public static void main(String[] args) {
+        
+    int a=5;
+    int b;
+        
+    System.out.println("a is :" +a);
+    b=a++;
+    System.out.println("a is :" +a);
+    System.out.println("b is :" +b);
+    b =++a;
+    System.out.println("a is :" +a);
+    System.out.println("b is :" +b);
+    b=a--;
+    System.out.println("a is :" +a);
+    System.out.println("b is :" +b);   
+    b=--a;
+    System.out.println("a is :" +a);
+    System.out.println("b is :" +b);   
+    }
+}
+
+
+LEETCODE
+
+1.2235 - Add Two Integers
+
+
+4.find area
+
+ 
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.print("Enter the radius:");
+    int r= sc.nextInt();
+    float pi= 3.144f;
+    float Area= pi*r*r;
+    System.out.println("The area is:" +Area);
+    }
+}
+
+LEETCODE
+
+2.
+class Solution {
+    public double[] convertTemperature(double celsius) {
+    double Kelvin = celsius + 273.15;
+    double Fahrenheit = celsius * 1.80 + 32.00;    
+    return new double[]{Kelvin,Fahrenheit};
+    }
+}
+
+5.
+
+class Main {
+    public static void main(String[]args){
+        
+    int a=60; //0011 1100
+    int b =13; //0000 1101
+    int c;
+        
+    c = a&b;
+    System.out.println("Answer is:" +c);
+    c = a|b;
+    System.out.println("Answer is:" +c);
+    c = a^b;
+    System.out.println("Answer is:" +c);
+    c=~a;
+    System.out.println("Answer is:" +c);
+
+        
+    }
+}
+  
+LEETCODE
+
+3.
+class Solution {
+    public boolean isPowerOfTwo(int n) {
+    // System.out.println("Ans:" +(n&(n-1)));
+    return n>0 && (n&(n-1))==0;     
+    }
+}
+
+DATA UNIT OF MEASUMENT 
+
+0,1 - BINARY dIGITS --- BITS
+
+bit,byte,kb,mb,gb,tb,pt 
+

@@ -1,0 +1,322 @@
+
+google meet link
+
+https://meet.google.com/ixh-ddzh-wfz
+
+-----------------------------------------------------------------------------------
+09/12/2026     WEDNESDAY
+
+--------------------------------------------------------------------------------------------------------------------------
+1523 LEETCODE
+
+class Solution {
+    public int countOdds(int low, int high) {
+        return (high+1)/2 - low/2;
+    }
+}
+----------------------------------------------------------------------------------------
+1.
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        for(int i =10;i<=10000;i++){
+            int temp=i,dig=0,sum=0; // multiple declarative statement
+            for(int j = temp;j>0;j=j/10) // to calculate digits
+                {
+                    dig++;
+                }
+                temp=i;
+
+            //Armstrong number
+            for(int k=temp;k>0;k=k/10){
+                int digit = k%10;
+                int pow = 1;
+
+               for(int m=1;m<=dig;m++){
+                   pow = pow*digit;
+                   sum = sum+pow;
+               } 
+                if(sum==i){
+                    System.out.println(i+ "");
+                }
+            }
+        }
+    }
+}
+----------------------------------------------------------------------------------------------
+
+Unicode characters 
+https://www.ssec.wisc.edu/~tomw/java/unicode.html#x0B80
+--------------------------------------------------------------------------------------------
+import java.util.Scanner;
+class main{
+    public static void main(String []args){
+        Scanner sc = new Scanner (System.in);
+        for (int i =10;i<=255;i++){
+            System.out.print((char)i + " ");
+        }
+    }
+}
+----------------------------------------------------------------------------------------------
+emoji character list 
+https://unicode.org/emoji/charts/full-emoji-list.html
+--------------------------------------------------------------------------------------------
+to calculate 
+https://www.russellcottrell.com/greek/utilities/SurrogatePairCalculator.htm
+
+import java.util.Scanner;
+class Main{
+    public static void main(String []args){
+        System.out.print("\uD83D\uDE01");
+    }
+}
+
+-------------------------------------------------------------------------------------
+import java.util.Scanner;
+class Main{
+    public static void main(String []args){
+        System.out.println("\uD83D\uDE01");
+        System.out.println("\uD83D\uDE0E");
+        System.out.println("\uD83E\uDD20");
+    }
+}
+
+----------------------------------LEETCODE-----------258-----------------------------
+LEETCODE
+
+258   add digits
+class Solution {
+    public int addDigits(int num) {
+        while(num >=10)
+        {
+            int sum =0;
+            while(num>0){
+                sum= sum+(num%10);
+                num/=10;
+            }
+            num = sum;
+        }
+        return num;
+    }
+}
+-----------------------------------------------------------------
+50 pow(x,n)
+
+import java.util.Scanner;
+
+class Solution{
+    public double myPow(double x,int n){
+     long exp =n;
+        if(exp<0) // if n is negative replace x as per the constraint
+        {
+            x=1/x;
+            exp =-exp;
+        }
+        double res =1;
+        while(exp>0){
+          if(exp%2==1)  // Multiply the res when the current exp is odd number
+          {
+              res=res*x;
+          }
+            x*=x; // Square the x
+            exp=exp/2; // half exp for each step
+        }
+        return res;
+    }
+}
+class Main
+{
+public static void main(String args[])
+{
+Solution s=new Solution();
+double res=s.myPow(2.10000,3);
+System.out.println(res);
+  res=s.myPow(2.00000,-2);
+System.out.println(res);
+
+}
+}
+------------------------------------------------1342 ---------LEETCODE---------------------------------------------------------
+1342 LEETCODE
+
+1342 – Number of Steps to Reduce a Number to Zero (Easy)
+
+Given an integer num, return the number of steps to reduce it to zero.
+In one step, if the current number is even, you have to divide it by 2, otherwise, you have to subtract 1 from it.
+
+Example 1:
+
+Input: num = 14
+Output: 6
+Explanation: 
+Step 1) 14 is even; divide by 2 and obtain 7. 
+Step 2) 7 is odd; subtract 1 and obtain 6.
+Step 3) 6 is even; divide by 2 and obtain 3. 
+Step 4) 3 is odd; subtract 1 and obtain 2. 
+Step 5) 2 is even; divide by 2 and obtain 1. 
+Step 6) 1 is odd; subtract 1 and obtain 0.
+Example 2:
+
+Input: num = 8
+Output: 4
+Explanation: 
+Step 1) 8 is even; divide by 2 and obtain 4. 
+Step 2) 4 is even; divide by 2 and obtain 2. 
+Step 3) 2 is even; divide by 2 and obtain 1. 
+Step 4) 1 is odd; subtract 1 and obtain 0.
+Example 3:
+
+Input: num = 123
+Output: 12
+ 
+
+Constraints:
+
+0 <= num <= 106
+============================ans=====================================================
+class Solution {
+    public int numberOfSteps(int num) {
+    int cnt =0;
+    for(; num>0;cnt++){
+        if(num%2==0)
+         num= num/2;
+        else
+        num=num-1;
+    }      
+    return cnt;
+    }
+} 
+---------------------------------------367------LEETCODE------------------------------------------
+
+class Solution {
+    public boolean isPerfectSquare(int num) {
+        for(int i=1;i<=num/i;i++){
+            if(i*i==num)
+            return true;
+        }
+        return false;
+    }
+}
+--------------------------------------172-------LEETCODE---------------------------------------------------------
+class Solution {
+    public int trailingZeroes(int n) {
+        int count=0;
+        for(int i=5;i<=n;i=i*5)
+        count=count+n/i;
+
+        return count;
+    }
+}
+__________________________________________2520-------------LEETCODE----------------------------------------------------
+class Solution {
+    public int countDigits(int num) {
+        int cnt=0;
+        for(int t=num;t>0;t=t/10){
+            int dig =t%10;
+            if(num % dig==0)
+            cnt++;
+        }
+        return cnt;
+    }
+}
+------------------------------------------------------------------------------------------------
+
+
+class Swap
+{
+void method(int a,int b) // Parameterized method
+{
+int temp=a;
+a=b;
+b=temp;
+}
+}
+class Main1
+{
+public static void main(String args[]) // Entry point
+{
+Swap s=new Swap();
+int a=10;
+int b=5;
+s.method(a,b);
+System.out.println("a is : " + a);
+System.out.println("b is : " + b);
+}
+}
+----------------------------------------------------------------------------------------------------
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+        Scanner sc = new Scanner (System.in);
+        System.out.print("Enter the no:");
+        int a= sc.nextInt();
+        for(int i =1;i<=a;i++){
+            for(int j =1;j<=i;j++){
+                System.out.print("*");
+            } System.out.println();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+        Scanner sc = new Scanner (System.in);
+        System.out.print("Enter the no:");
+        int a= sc.nextInt();
+        int n=1;
+        for(int i =1;i<=a;i++){
+            for(int j =1;j<=i;j++){
+                System.out.print(n++ +"");
+            } System.out.println();
+        }
+    }
+}                                                                                                          
+-------------------------------------------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+        Scanner sc = new Scanner (System.in);
+        System.out.print("Enter the no:");
+        int a= sc.nextInt(); 
+      
+        for(int i =1;i<=a;i++){
+              for(int s=i;s<=a;s++){
+            System.out.print(" ");
+        }
+            for(int j =1;j<=i;j++){
+                System.out.print(j +" ");
+            } System.out.println();
+        }
+    }
+}                                                                                                                                                                                                                        
+-----------------------------------------------------------------------------------------------------
+for(int s=i;s<=a;s++){
+            System.out.print(" ");
+        }
+-------------------------------------------------------
+import java.util.Scanner;
+public class Main{
+    public static void main(String []args){
+        Scanner sc = new Scanner (System.in);
+        System.out.print("Enter the no:");
+        int a= sc.nextInt(); 
+      
+        for(int i =1;i<=a;i++){
+              
+            for(int j =1;j<=i;j++){
+                System.out.print(j +" ");
+            } System.out.println();
+        }
+        for(int i =a;i>=1;i--){
+              
+            for(int j =1;j<=i;j++){
+                System.out.print(j +" ");
+            } System.out.println();
+        }
+    }
+}                                                                                                                                                                                                                        
+----------------------------------------------------------------------------------------------------------------------------------
